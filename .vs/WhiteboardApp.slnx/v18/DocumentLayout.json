@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|c:\\users\\oskar\\source\\repos\\whiteboardapp\\whiteboardapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|solutionrelative:whiteboardapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\whiteboardapp\\stickynotecontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|solutionrelative:whiteboardapp\\stickynotecontrol.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\whiteboardapp\\stickynotecontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|solutionrelative:whiteboardapp\\stickynotecontrol.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\whiteboardapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63678B7C-A71B-4345-8DC7-1B04BF8EB7EE}|WhiteboardApp\\WhiteboardApp.csproj|solutionrelative:whiteboardapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StickyNoteControl.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\StickyNoteControl.xaml.cs",
+              "RelativeDocumentMoniker": "WhiteboardApp\\StickyNoteControl.xaml.cs",
+              "ToolTip": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\StickyNoteControl.xaml.cs",
+              "RelativeToolTip": "WhiteboardApp\\StickyNoteControl.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:12:42.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StickyNoteControl.xaml",
+              "DocumentMoniker": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\StickyNoteControl.xaml",
+              "RelativeDocumentMoniker": "WhiteboardApp\\StickyNoteControl.xaml",
+              "ToolTip": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\StickyNoteControl.xaml",
+              "RelativeToolTip": "WhiteboardApp\\StickyNoteControl.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T15:12:38.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WhiteboardApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\MainWindow.xaml",
+              "RelativeToolTip": "WhiteboardApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-17T15:11:44.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WhiteboardApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\oskar\\source\\repos\\WhiteboardApp\\WhiteboardApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WhiteboardApp\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAADwv4cAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T15:11:43.986Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

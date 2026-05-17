@@ -1,0 +1,16 @@
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\bin\Debug\WhiteboardApp.exe.config
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\bin\Debug\WhiteboardApp.exe
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\bin\Debug\WhiteboardApp.pdb
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.csproj.AssemblyReference.cache
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\MainWindow.baml
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\StickyNoteControl.baml
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\MainWindow.g.cs
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\StickyNoteControl.g.cs
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\App.g.cs
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp_MarkupCompile.cache
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.g.resources
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.Properties.Resources.resources
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.csproj.GenerateResource.cache
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.csproj.CoreCompileInputs.cache
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.exe
+C:\Users\oskar\source\repos\WhiteboardApp\WhiteboardApp\obj\Debug\WhiteboardApp.pdb
