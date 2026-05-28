@@ -459,11 +459,6 @@ namespace WhiteboardApp
             if (string.IsNullOrWhiteSpace(playerName))
                 playerName = "Пользователь";
 
-            currentUser = new UserInfo
-            {
-                Name = playerName,
-                IsAdmin = connectWindow.IsHost
-            };
             isMultiplayer = true;
 
             if (connectWindow.IsHost)
@@ -474,9 +469,13 @@ namespace WhiteboardApp
                 server.OnMessageReceived += Server_OnMessageReceived;
                 server.Start();
 
-                currentUser.Id = server.Users[0].Id;
-                currentUser.IsAdmin = true;
-                server.Users[0].Name = playerName;
+                currentUser = new UserInfo
+                {
+                    Name = playerName,
+                    IsAdmin = true,
+                    Id = Guid.NewGuid().ToString("N")
+                };
+                server.Users.Add(currentUser);
 
                 NetworkStatus.Text = $"Хост: {server.LocalIP}";
                 NetworkButton.Visibility = Visibility.Collapsed;
@@ -488,6 +487,12 @@ namespace WhiteboardApp
             }
             else
             {
+                currentUser = new UserInfo
+                {
+                    Name = playerName,
+                    IsAdmin = false
+                };
+
                 client = new Client();
                 client.OnMessageReceived += Client_OnMessageReceived;
                 client.OnDisconnected += Client_OnDisconnected;
