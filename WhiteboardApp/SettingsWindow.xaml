@@ -1,0 +1,164 @@
+<Window x:Class="WhiteboardApp.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Настройки — Горячие клавиши" Height="450" Width="500"
+        WindowStartupLocation="CenterOwner"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        KeyDown="Window_KeyDown">
+
+    <Border Background="#F5F5F5" CornerRadius="10" BorderBrush="Black" BorderThickness="1">
+        <Border.Effect>
+            <DropShadowEffect ShadowDepth="3" Opacity="0.3" BlurRadius="10"/>
+        </Border.Effect>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Заголовок -->
+            <Border Grid.Row="0" Background="#2C3E50" CornerRadius="10,10,0,0" Height="35"
+                    MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <Grid>
+                    <TextBlock Text="⚙ Настройки — горячие клавиши"
+                               Foreground="White" FontSize="14" FontWeight="Bold"
+                               Margin="15,0,0,0" VerticalAlignment="Center"/>
+                    <Button Content="X" Width="30" Height="30"
+                            HorizontalAlignment="Right" Margin="0,0,5,0"
+                            Background="Transparent" Foreground="White"
+                            BorderThickness="0" FontSize="14" Cursor="Hand"
+                            Click="CloseButton_Click"/>
+                </Grid>
+            </Border>
+
+            <!-- Список горячих клавиш -->
+            <Border Grid.Row="1" Background="White" CornerRadius="0,0,0,0" BorderBrush="#E0E0E0" BorderThickness="0,0,0,1">
+                <ScrollViewer Margin="20,15">
+                    <StackPanel x:Name="HotkeysPanel">
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+1" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Черный маркер" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+2" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Красный маркер" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+3" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Зеленый маркер" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+4" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Синий маркер" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+5" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Ластик" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+N" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Новый стикер" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#E74C3C" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+Shift+X" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Очистить все" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#2C3E50" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="Ctrl+S" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Сохранить доску" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                        <Border BorderBrush="#EEEEEE" BorderThickness="0,0,0,1" Padding="10,8">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Border Grid.Column="0" Background="#555555" CornerRadius="4" Padding="12,4" Margin="0,0,15,0">
+                                    <TextBlock Text="F1" Foreground="White" FontWeight="Bold" FontSize="13"/>
+                                </Border>
+                                <TextBlock Grid.Column="1" Text="Открыть настройки" VerticalAlignment="Center" FontSize="14" Foreground="#333"/>
+                            </Grid>
+                        </Border>
+                    </StackPanel>
+                </ScrollViewer>
+            </Border>
+
+            <!-- Кнопка закрытия -->
+            <Border Grid.Row="2" Background="#F0F0F0" CornerRadius="0,0,10,10" Padding="10">
+                <Button Content="Закрыть" FontSize="13" FontWeight="SemiBold"
+                        Foreground="#333" Background="#E8E8E8" BorderThickness="0"
+                        Cursor="Hand" Padding="15,8"
+                        HorizontalAlignment="Center" Width="120" Click="CloseButton_Click"/>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

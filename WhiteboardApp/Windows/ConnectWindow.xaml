@@ -1,0 +1,72 @@
+<Window x:Class="WhiteboardApp.Windows.ConnectWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Whiteboard — подключение" Height="350" Width="450"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        KeyDown="Window_KeyDown">
+
+    <Border Background="#F5F5F5" CornerRadius="10" BorderBrush="Black" BorderThickness="1">
+        <Border.Effect>
+            <DropShadowEffect ShadowDepth="3" Opacity="0.3" BlurRadius="10"/>
+        </Border.Effect>
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Border Grid.Row="0" Background="#2C3E50" CornerRadius="10,10,0,0" Height="35"
+                    MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <Grid>
+                    <TextBlock Text="Whiteboard — подключение"
+                               Foreground="White" FontSize="14" FontWeight="Bold"
+                               Margin="15,0,0,0" VerticalAlignment="Center"/>
+                    <Button Content="X" Width="30" Height="30"
+                            HorizontalAlignment="Right" Margin="0,0,5,0"
+                            Background="Transparent" Foreground="White"
+                            BorderThickness="0" FontSize="14" Cursor="Hand"
+                            Click="CloseButton_Click"/>
+                </Grid>
+            </Border>
+
+            <StackPanel Grid.Row="1" Margin="30,20" VerticalAlignment="Center">
+                <TextBlock Text="Ваше имя:" FontWeight="SemiBold" Foreground="#555" Margin="0,0,0,5"/>
+                <TextBox x:Name="NameBox" Text="Пользователь" FontSize="14" Padding="8,6" Margin="0,0,0,15"/>
+
+                <Border Background="#E8F5E9" CornerRadius="6" Padding="12,10" Margin="0,0,0,15">
+                    <RadioButton x:Name="HostRadio" GroupName="Mode" IsChecked="True" FontSize="14" FontWeight="SemiBold" Foreground="#333">
+                        Создать доску (админ)
+                        <RadioButton.ContentTemplate>
+                            <DataTemplate>
+                                <TextBlock Text="Создать доску (админ)"/>
+                            </DataTemplate>
+                        </RadioButton.ContentTemplate>
+                    </RadioButton>
+                </Border>
+
+                <Border Background="#E3F2FD" CornerRadius="6" Padding="12,10" Margin="0,0,0,5">
+                    <StackPanel>
+                        <RadioButton x:Name="ClientRadio" GroupName="Mode" FontSize="14" FontWeight="SemiBold" Foreground="#333"
+                                     Checked="ClientRadio_Checked">
+                            Подключиться к доске
+                        </RadioButton>
+                        <TextBox x:Name="IPBox" Text="192.168." FontSize="14" Padding="8,6" Margin="20,8,0,0" Width="250"
+                                 HorizontalAlignment="Left" IsEnabled="False"/>
+                    </StackPanel>
+                </Border>
+
+                <TextBlock x:Name="StatusText" Foreground="#E74C3C" FontSize="12" Margin="0,5,0,5" TextWrapping="Wrap"/>
+
+                <Button x:Name="ActionButton" Content="Создать доску" FontSize="14" FontWeight="Bold"
+                        Foreground="White" Background="#2C3E50" BorderThickness="0"
+                        Cursor="Hand" Padding="20,10" HorizontalAlignment="Center" Width="200"
+                        Margin="0,10,0,0" Click="ActionButton_Click"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

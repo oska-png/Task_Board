@@ -1,0 +1,10 @@
+<UserControl x:Class="WhiteboardApp.Controls.UserListControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Border Background="#F8F8F8" BorderBrush="#E0E0E0" BorderThickness="1" CornerRadius="6" Padding="8">
+        <StackPanel>
+            <TextBlock Text="Пользователи" FontWeight="Bold" FontSize="13" Foreground="#555" Margin="0,0,0,6"/>
+            <ScrollViewer x:Name="UserItems" MaxHeight="200"/>
+        </StackPanel>
+    </Border>
+</UserControl>

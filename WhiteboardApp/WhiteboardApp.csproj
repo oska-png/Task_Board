@@ -43,6 +43,7 @@
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web.Extensions" />
     <Reference Include="System.Xaml">
       <RequiredTargetFramework>4.0</RequiredTargetFramework>
     </Reference>
@@ -74,6 +75,49 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="SettingsWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="SettingsWindow.xaml.cs">
+      <DependentUpon>SettingsWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <!-- Models -->
+    <Compile Include="Models\UserInfo.cs" />
+    <Compile Include="Models\StrokeData.cs" />
+    <Compile Include="Models\StickyNoteData.cs" />
+    <Compile Include="Models\BoardData.cs" />
+    <!-- Network -->
+    <Compile Include="Network\Message.cs" />
+    <Compile Include="Network\Server.cs" />
+    <Compile Include="Network\Client.cs" />
+    <!-- Controls -->
+    <Page Include="Controls\CursorOverlay.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="Controls\CursorOverlay.xaml.cs">
+      <DependentUpon>CursorOverlay.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Controls\UserListControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="Controls\UserListControl.xaml.cs">
+      <DependentUpon>UserListControl.xaml</DependentUpon>
+    </Compile>
+    <!-- Services -->
+    <Compile Include="Services\BoardManager.cs" />
+    <Compile Include="Services\BoardSerializer.cs" />
+    <!-- Windows -->
+    <Page Include="Windows\ConnectWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Compile Include="Windows\ConnectWindow.xaml.cs">
+      <DependentUpon>ConnectWindow.xaml</DependentUpon>
+    </Compile>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs">

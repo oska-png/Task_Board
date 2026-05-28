@@ -1,3 +1,8 @@
-"# Visual Studio" 
-".vs/WhiteboardApp.slnx" 
-".vs" 
+# Visual Studio
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
